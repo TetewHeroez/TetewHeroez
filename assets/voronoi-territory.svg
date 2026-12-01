@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1056" height="296" viewBox="0 0 1056 296" role="img" aria-labelledby="title desc">
 <title id="title">TetewHeroez — Programming languages</title>
-<desc id="desc">Weighted Voronoi diagram of language bytes. 17 public repositories, forks included. TeX 75.5%, Jupyter Notebook 21.5%, JavaScript 0.6%, TypeScript 0.6%, Blade 0.5%, Python 0.4%, Java 0.3%, PHP 0.2%, Other 0.4%</desc>
+<desc id="desc">Weighted Voronoi diagram of language bytes. 17 public repositories, forks included. TeX 75.5%, Jupyter Notebook 21.4%, JavaScript 0.6%, TypeScript 0.6%, Blade 0.5%, Python 0.5%, Java 0.3%, PHP 0.2%, Other 0.4%</desc>
 <!-- Layout adapted from beydemirfurkan/awesome-github-profile: Voronoi Territory (CC0). -->
 <style>text{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
 <rect width="1056" height="296" fill="#0b0f16"/>
 <g id="territories">
-<polygon points="16.000,207.034 16.000,107.170 41.179,34.486 50.129,16.000 541.678,16.000 557.055,50.031 554.570,251.796 542.064,280.000 45.630,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 75.5%</title></polygon>
-<text x="289.82" y="148.18" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
-<text x="289.82" y="165.18" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">75.5%</text>
-<polygon points="554.570,251.796 557.055,50.031 562.806,46.101 633.614,16.000 660.625,16.000 716.000,41.898 716.000,280.000 600.404,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 21.5%</title></polygon>
-<text x="637.56" y="152.49" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
-<text x="637.56" y="169.49" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">21.5%</text>
-<polygon points="562.806,46.101 560.400,16.000 633.614,16.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 0.6%</title></polygon>
-<polygon points="16.000,207.034 45.630,280.000 16.000,280.000" fill="#3178c6" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TypeScript: 0.6%</title></polygon>
-<polygon points="41.179,34.486 16.000,107.170 16.000,27.963" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Blade: 0.5%</title></polygon>
-<polygon points="554.570,251.796 600.404,280.000 542.064,280.000" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 0.4%</title></polygon>
-<polygon points="41.179,34.486 16.000,27.963 16.000,16.000 50.129,16.000" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 0.3%</title></polygon>
-<polygon points="562.806,46.101 557.055,50.031 541.678,16.000 560.400,16.000" fill="#e34c26" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>PHP: 0.2%</title></polygon>
-<polygon points="660.625,16.000 716.000,16.000 716.000,41.898" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 0.4%</title></polygon>
+<polygon points="16.000,207.085 16.000,107.105 41.172,34.477 50.120,16.000 541.500,16.000 556.948,50.178 554.516,250.929 541.674,280.000 45.623,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 75.5%</title></polygon>
+<text x="289.75" y="148.18" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
+<text x="289.75" y="165.18" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">75.5%</text>
+<polygon points="554.516,250.929 556.948,50.178 562.568,46.325 633.613,16.000 660.219,16.000 716.000,42.045 716.000,280.000 601.866,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 21.4%</title></polygon>
+<text x="637.58" y="152.41" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
+<text x="637.58" y="169.41" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">21.4%</text>
+<polygon points="562.568,46.325 560.209,16.000 633.613,16.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 0.6%</title></polygon>
+<polygon points="16.000,207.085 45.623,280.000 16.000,280.000" fill="#3178c6" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TypeScript: 0.6%</title></polygon>
+<polygon points="41.172,34.477 16.000,107.105 16.000,27.951" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Blade: 0.5%</title></polygon>
+<polygon points="554.516,250.929 601.866,280.000 541.674,280.000" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 0.5%</title></polygon>
+<polygon points="41.172,34.477 16.000,27.951 16.000,16.000 50.120,16.000" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 0.3%</title></polygon>
+<polygon points="562.568,46.325 556.948,50.178 541.500,16.000 560.209,16.000" fill="#e34c26" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>PHP: 0.2%</title></polygon>
+<polygon points="660.219,16.000 716.000,16.000 716.000,42.045" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 0.4%</title></polygon>
 </g>
 <g id="legend">
 <text x="748" y="24" font-size="10" fill="#7c86b8" letter-spacing="4">BY AREA</text>
@@ -27,7 +27,7 @@
 <text x="1040" y="58" text-anchor="end" font-size="12" fill="#7c86b8">75.5%</text>
 <rect x="748" y="76" width="12" height="12" rx="2" fill="#DA5B0B"/>
 <text x="772" y="86" font-size="12" fill="#c8d2e8">Jupyter Notebook</text>
-<text x="1040" y="86" text-anchor="end" font-size="12" fill="#7c86b8">21.5%</text>
+<text x="1040" y="86" text-anchor="end" font-size="12" fill="#7c86b8">21.4%</text>
 <rect x="748" y="104" width="12" height="12" rx="2" fill="#f1e05a"/>
 <text x="772" y="114" font-size="12" fill="#c8d2e8">JavaScript</text>
 <text x="1040" y="114" text-anchor="end" font-size="12" fill="#7c86b8">0.6%</text>
@@ -39,7 +39,7 @@
 <text x="1040" y="170" text-anchor="end" font-size="12" fill="#7c86b8">0.5%</text>
 <rect x="748" y="188" width="12" height="12" rx="2" fill="#3572a5"/>
 <text x="772" y="198" font-size="12" fill="#c8d2e8">Python</text>
-<text x="1040" y="198" text-anchor="end" font-size="12" fill="#7c86b8">0.4%</text>
+<text x="1040" y="198" text-anchor="end" font-size="12" fill="#7c86b8">0.5%</text>
 <rect x="748" y="216" width="12" height="12" rx="2" fill="#b07219"/>
 <text x="772" y="226" font-size="12" fill="#c8d2e8">Java</text>
 <text x="1040" y="226" text-anchor="end" font-size="12" fill="#7c86b8">0.3%</text>
