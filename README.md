@@ -34,9 +34,7 @@ I'm **Teo**, also known as **Tetew**, a mathematics graduate from **Institut Tek
 -->
 
 ## Statistics
-<p align="center">
-  <img src="https://stats-display.teosofihidayahagung.workers.dev/api/combined?theme=tokyonight" alt="GitHub Stats, Top Languages, and Contribution Streak" width="100%" />
-</p>
+![](https://stats-display.teosofihidayahagung.workers.dev/api/combined?theme=tokyonight)
 
 ## Donate
 You can support me on [Trakteer][trakteer].
