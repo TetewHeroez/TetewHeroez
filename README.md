@@ -32,9 +32,7 @@ I'm **Teo**, also known as **Tetew**, a mathematics graduate from **Institut Tek
 </p>
 
 ## Statistics
-![GitHub Stats](https://stats-display.teosofihidayahagung.workers.dev/api?username=tetewheroez&show_icons=true&include_all_commits=true&theme=tokyonight)
-![](https://stats-display.teosofihidayahagung.workers.dev/api/top-langs?username=tetewheroez&layout=compact&langs_count=8&theme=tokyonight)
-![](https://streak-stats.demolab.com/?user=tetewheroez&theme=tokyonight&hide_border=false)
+![GitHub Stats, Top Languages, and Contribution Streak](https://stats-display.teosofihidayahagung.workers.dev/api/combined?theme=tokyonight)
 
 ## Donate
 You can support me on [Trakteer][trakteer].
