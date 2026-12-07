@@ -25,14 +25,18 @@ I'm **Teo**, also known as **Tetew**, a mathematics graduate from **Institut Tek
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=black) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![Manim](./assets/manim-badge.svg)
 
+<!-- 
 <h2>Territory</h2>
 
 <p align="center">
   <img src="./assets/voronoi-territory.svg" alt="Programming language territory based on code bytes in my public repositories, including forks" width="100%" />
 </p>
+-->
 
 ## Statistics
-![GitHub Stats, Top Languages, and Contribution Streak](https://stats-display.teosofihidayahagung.workers.dev/api/combined?theme=tokyonight)
+<p align="center">
+  <img src="https://stats-display.teosofihidayahagung.workers.dev/api/combined?theme=tokyonight" alt="GitHub Stats, Top Languages, and Contribution Streak" width="100%" />
+</p>
 
 ## Donate
 You can support me on [Trakteer][trakteer].
