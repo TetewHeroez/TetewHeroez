@@ -5,19 +5,19 @@
 <style>text{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
 <rect width="1056" height="296" fill="#0b0f16"/>
 <g id="territories">
-<polygon points="16.000,185.714 16.000,109.041 41.977,34.005 50.746,16.000 534.332,16.000 552.456,55.035 553.988,58.978 548.733,247.870 534.346,280.000 52.356,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 74.4%</title></polygon>
-<text x="288.53" y="147.75" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
-<text x="288.53" y="164.75" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">74.4%</text>
-<polygon points="548.733,247.870 553.988,58.978 651.713,21.605 716.000,48.666 716.000,280.000 595.357,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 21.1%</title></polygon>
-<text x="635.87" y="157.58" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
-<text x="635.87" y="174.58" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">21.1%</text>
-<polygon points="651.713,21.605 553.988,58.978 552.456,55.035 555.436,16.000 651.464,16.000" fill="#3178c6" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TypeScript: 1.3%</title></polygon>
-<polygon points="16.000,185.714 52.356,280.000 16.000,280.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 0.9%</title></polygon>
-<polygon points="41.977,34.005 16.000,109.041 16.000,27.162" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 0.6%</title></polygon>
-<polygon points="548.733,247.870 595.357,280.000 534.346,280.000" fill="#00add8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Blade: 0.5%</title></polygon>
-<polygon points="41.977,34.005 16.000,27.162 16.000,16.000 50.746,16.000" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 0.2%</title></polygon>
-<polygon points="552.456,55.035 534.332,16.000 555.436,16.000" fill="#e34c26" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>HTML: 0.2%</title></polygon>
-<polygon points="651.713,21.605 651.464,16.000 716.000,16.000 716.000,48.666" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 0.7%</title></polygon>
+<polygon points="16.000,185.697 16.000,110.086 42.316,33.901 51.044,16.000 534.350,16.000 552.476,55.024 554.010,58.972 548.766,247.877 534.382,280.000 52.343,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 74.4%</title></polygon>
+<text x="288.60" y="147.76" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
+<text x="288.60" y="164.76" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">74.4%</text>
+<polygon points="548.766,247.877 554.010,58.972 651.720,21.608 716.000,48.661 716.000,280.000 595.396,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 21.1%</title></polygon>
+<text x="635.89" y="157.58" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
+<text x="635.89" y="174.58" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">21.1%</text>
+<polygon points="651.720,21.608 554.010,58.972 552.476,55.024 555.457,16.000 651.471,16.000" fill="#3178c6" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TypeScript: 1.3%</title></polygon>
+<polygon points="16.000,185.697 52.343,280.000 16.000,280.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 0.9%</title></polygon>
+<polygon points="42.316,33.901 16.000,110.086 16.000,26.947" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 0.6%</title></polygon>
+<polygon points="548.766,247.877 595.396,280.000 534.382,280.000" fill="#00add8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Blade: 0.5%</title></polygon>
+<polygon points="42.316,33.901 16.000,26.947 16.000,16.000 51.044,16.000" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 0.2%</title></polygon>
+<polygon points="552.476,55.024 534.350,16.000 555.457,16.000" fill="#e34c26" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>HTML: 0.2%</title></polygon>
+<polygon points="651.720,21.608 651.471,16.000 716.000,16.000 716.000,48.661" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 0.7%</title></polygon>
 </g>
 <g id="legend">
 <text x="748" y="24" font-size="10" fill="#7c86b8" letter-spacing="4">BY AREA</text>
