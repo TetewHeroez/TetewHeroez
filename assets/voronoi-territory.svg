@@ -1,59 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1056" height="296" viewBox="0 0 1056 296" role="img" aria-labelledby="title desc">
 <title id="title">TetewHeroez — Programming languages</title>
-<desc id="desc">Weighted Voronoi diagram of language bytes. 22 public repositories, forks included. TeX 50.6%, Jupyter Notebook 14.4%, JavaScript 8.3%, C 7.9%, HTML 6.4%, Rust 5.4%, Java 2.0%, Python 1.6%, Other 3.3%</desc>
+<desc id="desc">Weighted Voronoi diagram of language bytes. 23 public repositories, forks included. TeX 58.9%, Jupyter Notebook 16.8%, C 9.3%, Rust 6.3%, Java 2.3%, Python 2.2%, JavaScript 1.7%, TypeScript 1.0%, Other 1.5%</desc>
 <!-- Layout adapted from beydemirfurkan/awesome-github-profile: Voronoi Territory (CC0). -->
 <style>text{font-family:ui-monospace,Menlo,Consolas,monospace}</style>
 <rect width="1056" height="296" fill="#0b0f16"/>
 <g id="territories">
-<polygon points="109.103,146.345 123.281,88.798 165.012,16.000 447.600,16.000 492.195,89.393 508.852,150.494 461.283,280.000 148.655,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 50.6%</title></polygon>
-<text x="307.45" y="148.92" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
-<text x="307.45" y="165.92" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">50.6%</text>
-<polygon points="544.264,159.430 645.089,85.257 716.000,102.931 716.000,280.000 586.078,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 14.4%</title></polygon>
-<text x="642.85" y="189.59" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
-<text x="642.85" y="206.59" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">14.4%</text>
-<polygon points="645.089,85.257 544.264,159.430 508.852,150.494 492.195,89.393 530.187,16.000 628.879,16.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 8.3%</title></polygon>
-<text x="564.92" y="79.61" text-anchor="middle" fill="#0b0f16" font-size="12" font-weight="700">JavaScript</text>
-<text x="564.92" y="96.61" text-anchor="middle" fill="#0b0f16" font-size="11" opacity="0.7">8.3%</text>
-<polygon points="16.000,155.331 109.103,146.345 148.655,280.000 16.000,280.000" fill="#555555" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>C: 7.9%</title></polygon>
-<text x="73.76" y="219.01" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">C</text>
-<text x="73.76" y="236.01" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">7.9%</text>
-<polygon points="16.000,155.331 16.000,16.000 63.891,16.000 123.281,88.798 109.103,146.345" fill="#e34c26" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>HTML: 6.4%</title></polygon>
-<text x="60.97" y="89.47" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">HTML</text>
-<text x="60.97" y="106.47" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">6.4%</text>
-<polygon points="508.852,150.494 544.264,159.430 586.078,280.000 461.283,280.000" fill="#dea584" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Rust: 5.4%</title></polygon>
-<polygon points="123.281,88.798 63.891,16.000 165.012,16.000" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 2.0%</title></polygon>
-<polygon points="492.195,89.393 447.600,16.000 530.187,16.000" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 1.6%</title></polygon>
-<polygon points="645.089,85.257 628.879,16.000 716.000,16.000 716.000,102.931" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 3.3%</title></polygon>
+<polygon points="70.200,119.803 82.717,71.459 109.601,16.000 467.723,16.000 502.596,78.824 521.531,149.688 516.551,189.732 475.975,280.000 109.432,280.000" fill="#3D6117" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TeX: 58.9%</title></polygon>
+<text x="295.13" y="147.74" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">TeX</text>
+<text x="295.13" y="164.74" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">58.9%</text>
+<polygon points="516.551,189.732 521.531,149.688 685.734,83.020 716.000,96.786 716.000,280.000 565.407,280.000" fill="#DA5B0B" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Jupyter Notebook: 16.8%</title></polygon>
+<text x="630.04" y="191.51" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">Jupyter Notebook</text>
+<text x="630.04" y="208.51" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">16.8%</text>
+<polygon points="685.734,83.020 521.531,149.688 502.596,78.824 527.691,16.000 672.080,16.000" fill="#555555" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>C: 9.3%</title></polygon>
+<text x="587.22" y="70.17" text-anchor="middle" fill="#f4f7ff" font-size="12" font-weight="700">C</text>
+<text x="587.22" y="87.17" text-anchor="middle" fill="#f4f7ff" font-size="11" opacity="0.7">9.3%</text>
+<polygon points="16.000,124.891 70.200,119.803 109.432,280.000 16.000,280.000" fill="#dea584" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Rust: 6.3%</title></polygon>
+<text x="54.01" y="208.01" text-anchor="middle" fill="#0b0f16" font-size="12" font-weight="700">Rust</text>
+<text x="54.01" y="225.01" text-anchor="middle" fill="#0b0f16" font-size="11" opacity="0.7">6.3%</text>
+<polygon points="16.000,124.891 16.000,34.523 82.717,71.459 70.200,119.803" fill="#b07219" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Java: 2.3%</title></polygon>
+<polygon points="516.551,189.732 565.407,280.000 475.975,280.000" fill="#3572a5" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Python: 2.2%</title></polygon>
+<polygon points="82.717,71.459 16.000,34.523 16.000,16.000 109.601,16.000" fill="#f1e05a" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>JavaScript: 1.7%</title></polygon>
+<polygon points="502.596,78.824 467.723,16.000 527.691,16.000" fill="#3178c6" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>TypeScript: 1.0%</title></polygon>
+<polygon points="685.734,83.020 672.080,16.000 716.000,16.000 716.000,96.786" fill="#7c86b8" fill-opacity="0.85" stroke="#0b0f16" stroke-width="2"><title>Other: 1.5%</title></polygon>
 </g>
 <g id="legend">
 <text x="748" y="24" font-size="10" fill="#7c86b8" letter-spacing="4">BY AREA</text>
 <line x1="748" y1="36" x2="1040" y2="36" stroke="#1e2637"/>
 <rect x="748" y="48" width="12" height="12" rx="2" fill="#3D6117"/>
 <text x="772" y="58" font-size="12" fill="#c8d2e8">TeX</text>
-<text x="1040" y="58" text-anchor="end" font-size="12" fill="#7c86b8">50.6%</text>
+<text x="1040" y="58" text-anchor="end" font-size="12" fill="#7c86b8">58.9%</text>
 <rect x="748" y="76" width="12" height="12" rx="2" fill="#DA5B0B"/>
 <text x="772" y="86" font-size="12" fill="#c8d2e8">Jupyter Notebook</text>
-<text x="1040" y="86" text-anchor="end" font-size="12" fill="#7c86b8">14.4%</text>
-<rect x="748" y="104" width="12" height="12" rx="2" fill="#f1e05a"/>
-<text x="772" y="114" font-size="12" fill="#c8d2e8">JavaScript</text>
-<text x="1040" y="114" text-anchor="end" font-size="12" fill="#7c86b8">8.3%</text>
-<rect x="748" y="132" width="12" height="12" rx="2" fill="#555555"/>
-<text x="772" y="142" font-size="12" fill="#c8d2e8">C</text>
-<text x="1040" y="142" text-anchor="end" font-size="12" fill="#7c86b8">7.9%</text>
-<rect x="748" y="160" width="12" height="12" rx="2" fill="#e34c26"/>
-<text x="772" y="170" font-size="12" fill="#c8d2e8">HTML</text>
-<text x="1040" y="170" text-anchor="end" font-size="12" fill="#7c86b8">6.4%</text>
-<rect x="748" y="188" width="12" height="12" rx="2" fill="#dea584"/>
-<text x="772" y="198" font-size="12" fill="#c8d2e8">Rust</text>
-<text x="1040" y="198" text-anchor="end" font-size="12" fill="#7c86b8">5.4%</text>
-<rect x="748" y="216" width="12" height="12" rx="2" fill="#b07219"/>
-<text x="772" y="226" font-size="12" fill="#c8d2e8">Java</text>
-<text x="1040" y="226" text-anchor="end" font-size="12" fill="#7c86b8">2.0%</text>
-<rect x="748" y="244" width="12" height="12" rx="2" fill="#3572a5"/>
-<text x="772" y="254" font-size="12" fill="#c8d2e8">Python</text>
-<text x="1040" y="254" text-anchor="end" font-size="12" fill="#7c86b8">1.6%</text>
+<text x="1040" y="86" text-anchor="end" font-size="12" fill="#7c86b8">16.8%</text>
+<rect x="748" y="104" width="12" height="12" rx="2" fill="#555555"/>
+<text x="772" y="114" font-size="12" fill="#c8d2e8">C</text>
+<text x="1040" y="114" text-anchor="end" font-size="12" fill="#7c86b8">9.3%</text>
+<rect x="748" y="132" width="12" height="12" rx="2" fill="#dea584"/>
+<text x="772" y="142" font-size="12" fill="#c8d2e8">Rust</text>
+<text x="1040" y="142" text-anchor="end" font-size="12" fill="#7c86b8">6.3%</text>
+<rect x="748" y="160" width="12" height="12" rx="2" fill="#b07219"/>
+<text x="772" y="170" font-size="12" fill="#c8d2e8">Java</text>
+<text x="1040" y="170" text-anchor="end" font-size="12" fill="#7c86b8">2.3%</text>
+<rect x="748" y="188" width="12" height="12" rx="2" fill="#3572a5"/>
+<text x="772" y="198" font-size="12" fill="#c8d2e8">Python</text>
+<text x="1040" y="198" text-anchor="end" font-size="12" fill="#7c86b8">2.2%</text>
+<rect x="748" y="216" width="12" height="12" rx="2" fill="#f1e05a"/>
+<text x="772" y="226" font-size="12" fill="#c8d2e8">JavaScript</text>
+<text x="1040" y="226" text-anchor="end" font-size="12" fill="#7c86b8">1.7%</text>
+<rect x="748" y="244" width="12" height="12" rx="2" fill="#3178c6"/>
+<text x="772" y="254" font-size="12" fill="#c8d2e8">TypeScript</text>
+<text x="1040" y="254" text-anchor="end" font-size="12" fill="#7c86b8">1.0%</text>
 <rect x="748" y="272" width="12" height="12" rx="2" fill="#7c86b8"/>
 <text x="772" y="282" font-size="12" fill="#c8d2e8">Other</text>
-<text x="1040" y="282" text-anchor="end" font-size="12" fill="#7c86b8">3.3%</text>
+<text x="1040" y="282" text-anchor="end" font-size="12" fill="#7c86b8">1.5%</text>
 </g>
 </svg>
